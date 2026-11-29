@@ -1,0 +1,3 @@
+Cod default prog: 000000
+
+Se reseteaza cu jumperii de pe spate codul
