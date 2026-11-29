@@ -2,3 +2,5 @@ cod default prog (NLX): 2012
 cod default acc (NLX): 1234
 cod default prog (NLA): nu este, se face din distribuitori si jumperi
 cod default acc (NLA): 1234 (F4 nr ap 1234)
+
+Credits pentru sonerii : @whc2001 (YT/Twitter)
