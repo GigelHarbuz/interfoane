@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <title>GFB-interfoane</title>
+  <meta name="description" content="A static, flat-file browser for a folder archive.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='600' fill='%23fff' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="brand" href="#/">GFileBrowser <span class="version">1.1</span> (interfoane)</a>
+    </header>
+
+    <div class="pathbar">
+      <nav id="crumbs" class="crumbs" aria-label="Folder path"></nav>
+      <label class="search">
+        <span class="sr-only">Search all files</span>
+        <input id="searchInput" type="search" placeholder="Search" autocomplete="off" spellcheck="false">
+      </label>
+    </div>
+
+    <p id="summary" class="summary"></p>
+
+    <section id="foldersSection" class="folders" aria-label="Folders" hidden>
+      <ul id="folderList" class="rows"></ul>
+    </section>
+
+    <section class="files" aria-label="Files">
+      <ul id="fileList" class="rows"></ul>
+      <div id="empty" class="empty" hidden></div>
+      <div id="moreWrap" class="more" hidden>
+        <button id="moreBtn" class="textbtn" type="button">Show more</button>
+        <span id="moreCount"></span>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span id="footMeta"></span>
+      <span id="builtAt"></span>
+    </footer>
+  </div>
+
+  <dialog id="viewer" class="viewer" aria-labelledby="viewerName">
+    <div class="panel">
+      <header class="vhead">
+        <div class="vtitle">
+          <span id="viewerIcon" class="vicon" aria-hidden="true"></span>
+          <div class="vnames">
+            <h2 id="viewerName"></h2>
+            <p id="viewerMeta"></p>
+          </div>
+        </div>
+        <button id="viewerClose" class="close" type="button" aria-label="Close">Close</button>
+      </header>
+
+      <div id="viewerBody" class="vbody"></div>
+
+      <footer class="vfoot">
+        <div class="vnav">
+          <button id="prevBtn" class="btn" type="button" disabled>&larr; Prev</button>
+          <span id="viewerPos"></span>
+          <button id="nextBtn" class="btn" type="button" disabled>Next &rarr;</button>
+        </div>
+        <div class="vacts">
+          <a id="viewerOpen" class="btn" target="_blank" rel="noopener">Open</a>
+          <a id="viewerDownload" class="btn" download>Download</a>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">This browser needs JavaScript to read <code>file_table.json</code>.</p>
+  </noscript>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
