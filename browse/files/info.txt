@@ -2,5 +2,6 @@ Toate fisierele apartin companiilor care au facut produsul!
 A se folosi doar in scop educational.
 Fisierele sunt colectate de pe Internet, toate sunt disponibile public.
 
+Programe Electra gasesti pe https://www.electrainstal.ro/documentatii-noi-sisteme-electra/
 
 made by GigelHarbuz 2026
