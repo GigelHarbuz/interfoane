@@ -1,6 +1,6 @@
 {
   "format": "gfilebrowser/1",
-  "generated_at": "2026-11-29T19:52:30+02:00",
+  "generated_at": "2026-11-29T21:29:40+02:00",
   "source_name": "manuale_NESORTAT",
   "root": {
     "type": "folder",
@@ -12,6 +12,87 @@
         "name": "electra",
         "path": "electra",
         "children": [
+          {
+            "type": "file",
+            "name": "900728-electra-Detalii_conexiuni_camera_video_oct.2012.pdf",
+            "path": "electra/900728-electra-Detalii_conexiuni_camera_video_oct.2012.pdf",
+            "stored": "900728-electra-Detalii_conexiuni_camera_video_oct.2012.pdf",
+            "size": 1420861,
+            "mtime": "2026-11-29T21:26:48+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900736-electra-Conectarea-adaptorului-surdomuti-la-PAS.12A.pdf",
+            "path": "electra/900736-electra-Conectarea-adaptorului-surdomuti-la-PAS.12A.pdf",
+            "stored": "900736-electra-Conectarea-adaptorului-surdomuti-la-PAS.12A.pdf",
+            "size": 285849,
+            "mtime": "2026-11-29T21:27:48+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900757-electra-elt_manual_instalare_basic_bloc_audio_9.2012_web.pdf",
+            "path": "electra/900757-electra-elt_manual_instalare_basic_bloc_audio_9.2012_web.pdf",
+            "stored": "900757-electra-elt_manual_instalare_basic_bloc_audio_9.2012_web.pdf",
+            "size": 2213457,
+            "mtime": "2026-11-29T21:24:13+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900759-electra-ELECTRA_Instructiuni_PMD.V1P_Nov2010.pdf",
+            "path": "electra/900759-electra-ELECTRA_Instructiuni_PMD.V1P_Nov2010.pdf",
+            "stored": "900759-electra-ELECTRA_Instructiuni_PMD.V1P_Nov2010.pdf",
+            "size": 932489,
+            "mtime": "2026-11-29T21:23:38+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900760-electra-ELECTRA_Instructiuni_PMD.A1P_Nov2010.pdf",
+            "path": "electra/900760-electra-ELECTRA_Instructiuni_PMD.A1P_Nov2010.pdf",
+            "stored": "900760-electra-ELECTRA_Instructiuni_PMD.A1P_Nov2010.pdf",
+            "size": 855569,
+            "mtime": "2026-11-29T21:23:13+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900761-electra-ELECTRA_Instructiuni_KitLowCost_Mai2010.pdf",
+            "path": "electra/900761-electra-ELECTRA_Instructiuni_KitLowCost_Mai2010.pdf",
+            "stored": "900761-electra-ELECTRA_Instructiuni_KitLowCost_Mai2010.pdf",
+            "size": 1322163,
+            "mtime": "2026-11-29T21:23:06+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900762-electra-Instalatie-VILA-cu-PAM01-D.pdf",
+            "path": "electra/900762-electra-Instalatie-VILA-cu-PAM01-D.pdf",
+            "stored": "900762-electra-Instalatie-VILA-cu-PAM01-D.pdf",
+            "size": 1298997,
+            "mtime": "2026-11-29T21:22:48+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900763-electra-Instalatie-VILA-cu-PAM01-V.pdf",
+            "path": "electra/900763-electra-Instalatie-VILA-cu-PAM01-V.pdf",
+            "stored": "900763-electra-Instalatie-VILA-cu-PAM01-V.pdf",
+            "size": 1792414,
+            "mtime": "2026-11-29T21:22:40+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "900764-electra-Instalatie-VILA-cu-PAM0x-T.pdf",
+            "path": "electra/900764-electra-Instalatie-VILA-cu-PAM0x-T.pdf",
+            "stored": "900764-electra-Instalatie-VILA-cu-PAM0x-T.pdf",
+            "size": 347520,
+            "mtime": "2026-11-29T21:22:34+02:00",
+            "ext": "pdf"
+          },
           {
             "type": "file",
             "name": "69107408-Catalog-Electra-Noiembrie-2007.pdf",
@@ -77,12 +158,75 @@
           },
           {
             "type": "file",
+            "name": "electra_instructiuni_dac03_mai2006.pdf",
+            "path": "electra/electra_instructiuni_dac03_mai2006.pdf",
+            "stored": "electra_instructiuni_dac03_mai2006.pdf",
+            "size": 647175,
+            "mtime": "2026-11-29T21:21:55+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "electra_instructiuni_dac03p_nov2006.pdf",
+            "path": "electra/electra_instructiuni_dac03p_nov2006.pdf",
+            "stored": "electra_instructiuni_dac03p_nov2006.pdf",
+            "size": 1158895,
+            "mtime": "2026-11-29T21:21:46+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "electra_instructiuni_dac04p_martie2007.pdf",
+            "path": "electra/electra_instructiuni_dac04p_martie2007.pdf",
+            "stored": "electra_instructiuni_dac04p_martie2007.pdf",
+            "size": 1281476,
+            "mtime": "2026-11-29T21:22:00+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "electra_instructiuni_dac-s_iulie2005.pdf",
+            "path": "electra/electra_instructiuni_dac-s_iulie2005.pdf",
+            "stored": "electra_instructiuni_dac-s_iulie2005.pdf",
+            "size": 181334,
+            "mtime": "2026-11-29T21:21:26+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "electra_instructiuni_dac-t_iulie2005.pdf",
+            "path": "electra/electra_instructiuni_dac-t_iulie2005.pdf",
+            "stored": "electra_instructiuni_dac-t_iulie2005.pdf",
+            "size": 161042,
+            "mtime": "2026-11-29T21:21:31+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
+            "name": "electra_instructiuni_dac.p1g_dac.k1g_dac.pis_febr2008.pdf",
+            "path": "electra/electra_instructiuni_dac.p1g_dac.k1g_dac.pis_febr2008.pdf",
+            "stored": "electra_instructiuni_dac.p1g_dac.k1g_dac.pis_febr2008.pdf",
+            "size": 122188,
+            "mtime": "2026-11-29T21:22:20+02:00",
+            "ext": "pdf"
+          },
+          {
+            "type": "file",
             "name": "electra_mss_decode.py",
             "path": "electra/electra_mss_decode.py",
             "stored": "electra_mss_decode.py",
             "size": 176,
             "mtime": "2026-03-15T19:02:46+02:00",
             "ext": "py"
+          },
+          {
+            "type": "file",
+            "name": "elt_manual_instalare_evolution_bloc_video_9.2012_web.pdf",
+            "path": "electra/elt_manual_instalare_evolution_bloc_video_9.2012_web.pdf",
+            "stored": "elt_manual_instalare_evolution_bloc_video_9.2012_web.pdf",
+            "size": 2543421,
+            "mtime": "2026-11-29T21:24:00+02:00",
+            "ext": "pdf"
           },
           {
             "type": "file",
@@ -661,6 +805,78 @@
   },
   "files": [
     {
+      "name": "900728-electra-Detalii_conexiuni_camera_video_oct.2012.pdf",
+      "path": "electra/900728-electra-Detalii_conexiuni_camera_video_oct.2012.pdf",
+      "stored": "900728-electra-Detalii_conexiuni_camera_video_oct.2012.pdf",
+      "size": 1420861,
+      "mtime": "2026-11-29T21:26:48+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900736-electra-Conectarea-adaptorului-surdomuti-la-PAS.12A.pdf",
+      "path": "electra/900736-electra-Conectarea-adaptorului-surdomuti-la-PAS.12A.pdf",
+      "stored": "900736-electra-Conectarea-adaptorului-surdomuti-la-PAS.12A.pdf",
+      "size": 285849,
+      "mtime": "2026-11-29T21:27:48+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900757-electra-elt_manual_instalare_basic_bloc_audio_9.2012_web.pdf",
+      "path": "electra/900757-electra-elt_manual_instalare_basic_bloc_audio_9.2012_web.pdf",
+      "stored": "900757-electra-elt_manual_instalare_basic_bloc_audio_9.2012_web.pdf",
+      "size": 2213457,
+      "mtime": "2026-11-29T21:24:13+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900759-electra-ELECTRA_Instructiuni_PMD.V1P_Nov2010.pdf",
+      "path": "electra/900759-electra-ELECTRA_Instructiuni_PMD.V1P_Nov2010.pdf",
+      "stored": "900759-electra-ELECTRA_Instructiuni_PMD.V1P_Nov2010.pdf",
+      "size": 932489,
+      "mtime": "2026-11-29T21:23:38+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900760-electra-ELECTRA_Instructiuni_PMD.A1P_Nov2010.pdf",
+      "path": "electra/900760-electra-ELECTRA_Instructiuni_PMD.A1P_Nov2010.pdf",
+      "stored": "900760-electra-ELECTRA_Instructiuni_PMD.A1P_Nov2010.pdf",
+      "size": 855569,
+      "mtime": "2026-11-29T21:23:13+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900761-electra-ELECTRA_Instructiuni_KitLowCost_Mai2010.pdf",
+      "path": "electra/900761-electra-ELECTRA_Instructiuni_KitLowCost_Mai2010.pdf",
+      "stored": "900761-electra-ELECTRA_Instructiuni_KitLowCost_Mai2010.pdf",
+      "size": 1322163,
+      "mtime": "2026-11-29T21:23:06+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900762-electra-Instalatie-VILA-cu-PAM01-D.pdf",
+      "path": "electra/900762-electra-Instalatie-VILA-cu-PAM01-D.pdf",
+      "stored": "900762-electra-Instalatie-VILA-cu-PAM01-D.pdf",
+      "size": 1298997,
+      "mtime": "2026-11-29T21:22:48+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900763-electra-Instalatie-VILA-cu-PAM01-V.pdf",
+      "path": "electra/900763-electra-Instalatie-VILA-cu-PAM01-V.pdf",
+      "stored": "900763-electra-Instalatie-VILA-cu-PAM01-V.pdf",
+      "size": 1792414,
+      "mtime": "2026-11-29T21:22:40+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "900764-electra-Instalatie-VILA-cu-PAM0x-T.pdf",
+      "path": "electra/900764-electra-Instalatie-VILA-cu-PAM0x-T.pdf",
+      "stored": "900764-electra-Instalatie-VILA-cu-PAM0x-T.pdf",
+      "size": 347520,
+      "mtime": "2026-11-29T21:22:34+02:00",
+      "ext": "pdf"
+    },
+    {
       "name": "69107408-Catalog-Electra-Noiembrie-2007.pdf",
       "path": "electra/69107408-Catalog-Electra-Noiembrie-2007.pdf",
       "stored": "69107408-Catalog-Electra-Noiembrie-2007.pdf",
@@ -717,12 +933,68 @@
       "ext": "pdf"
     },
     {
+      "name": "electra_instructiuni_dac03_mai2006.pdf",
+      "path": "electra/electra_instructiuni_dac03_mai2006.pdf",
+      "stored": "electra_instructiuni_dac03_mai2006.pdf",
+      "size": 647175,
+      "mtime": "2026-11-29T21:21:55+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "electra_instructiuni_dac03p_nov2006.pdf",
+      "path": "electra/electra_instructiuni_dac03p_nov2006.pdf",
+      "stored": "electra_instructiuni_dac03p_nov2006.pdf",
+      "size": 1158895,
+      "mtime": "2026-11-29T21:21:46+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "electra_instructiuni_dac04p_martie2007.pdf",
+      "path": "electra/electra_instructiuni_dac04p_martie2007.pdf",
+      "stored": "electra_instructiuni_dac04p_martie2007.pdf",
+      "size": 1281476,
+      "mtime": "2026-11-29T21:22:00+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "electra_instructiuni_dac-s_iulie2005.pdf",
+      "path": "electra/electra_instructiuni_dac-s_iulie2005.pdf",
+      "stored": "electra_instructiuni_dac-s_iulie2005.pdf",
+      "size": 181334,
+      "mtime": "2026-11-29T21:21:26+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "electra_instructiuni_dac-t_iulie2005.pdf",
+      "path": "electra/electra_instructiuni_dac-t_iulie2005.pdf",
+      "stored": "electra_instructiuni_dac-t_iulie2005.pdf",
+      "size": 161042,
+      "mtime": "2026-11-29T21:21:31+02:00",
+      "ext": "pdf"
+    },
+    {
+      "name": "electra_instructiuni_dac.p1g_dac.k1g_dac.pis_febr2008.pdf",
+      "path": "electra/electra_instructiuni_dac.p1g_dac.k1g_dac.pis_febr2008.pdf",
+      "stored": "electra_instructiuni_dac.p1g_dac.k1g_dac.pis_febr2008.pdf",
+      "size": 122188,
+      "mtime": "2026-11-29T21:22:20+02:00",
+      "ext": "pdf"
+    },
+    {
       "name": "electra_mss_decode.py",
       "path": "electra/electra_mss_decode.py",
       "stored": "electra_mss_decode.py",
       "size": 176,
       "mtime": "2026-03-15T19:02:46+02:00",
       "ext": "py"
+    },
+    {
+      "name": "elt_manual_instalare_evolution_bloc_video_9.2012_web.pdf",
+      "path": "electra/elt_manual_instalare_evolution_bloc_video_9.2012_web.pdf",
+      "stored": "elt_manual_instalare_evolution_bloc_video_9.2012_web.pdf",
+      "size": 2543421,
+      "mtime": "2026-11-29T21:24:00+02:00",
+      "ext": "pdf"
     },
     {
       "name": "Fisa_tehnica_Automat_pentru_iluminat_Electra_API.11G_aparent.pdf",
@@ -1190,8 +1462,8 @@
     }
   ],
   "stats": {
-    "files": 66,
+    "files": 82,
     "folders": 8,
-    "bytes": 90423680
+    "bytes": 106988530
   }
 }
