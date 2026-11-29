@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carti tehnice, manuale interfoane/citioare RFID/etc.</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0e1116;--panel:#161b22;--line:#262d38;--fg:#e6edf3;--muted:#8b949e;--accent:#4c8dff;--accent2:#3fb950}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;width:100%;max-width:460px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+h1{margin:0 0 4px;font-size:22px;letter-spacing:.2px}
+h1 b{color:var(--accent)}
+.sub{margin:0 0 22px;color:var(--muted);font-size:13px}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1.5px dashed var(--line);border-radius:12px;padding:34px 16px;text-align:center;cursor:pointer;transition:border-color .15s,background .15s;color:var(--muted)}
+.drop:hover,.drop.over{border-color:var(--accent);background:rgba(76,141,255,.06);color:var(--fg)}
+.drop .big{font-size:15px;color:var(--fg);font-weight:600}
+.drop .hint{font-size:12px}
+.icon{width:34px;height:34px;opacity:.8}
+input[type=file]{display:none}
+.status{margin:18px 0 0;min-height:20px;font-size:13px;color:var(--muted);text-align:center}
+audio{margin:18px 0 0;width:100%}
+.dl{display:block;text-align:center;margin:16px 0 0;padding:11px;border-radius:10px;background:var(--accent2);color:#04140a;font-weight:600;text-decoration:none;transition:filter .15s}
+.dl:hover{filter:brightness(1.08)}
+.dl[hidden]{display:none}
+.foot{margin-top:20px;text-align:center;color:var(--muted);font-size:11px}
+.example{text-align:center}
+.bt{
+  border-radius: 7px;
+  padding: 30px 30px;
+  transition-duration: 0.2s;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+  font-size: 32px;
+  margin: 6px;
+  display: inline-block;
+  position: relative;
+} 
+.bt:hover {
+  transform: scale(1.5);
+}
+</style>
+</head>
+<body>
+  <main class="card">
+    
+    <h1>Interfoane</h1>
+    <br>
+    <p>Colectie de carti tehnice/manuale/fisiere utile pentru control acces (RFID, interfoane, etc.)</p>
+    <p>Toate fisierele/manualele apartin companiilor producatoare, acesta este doar o arhiva <strong>doar PENTRU scop educational</strong>. Nu folositi in alte scopuri. Daca doriti stergerea unor fisiere, deschideti un Issue pe Githubul proiectului.</p>
+    <br>
+    <br>
+    <div class="example"><button class="bt" id="open" onclick="deschide()">Vezi fisierele</button></div>
+    <br>
+    <br>
+    <span class="sub">made by GigelHarbuz 2026</span>
+</main>
+<script>
+  function deschide(){
+    console.log("deschis");
+    window.location.href = "browse/index.html";
+  }
+</script>
+</body>
+</html>
