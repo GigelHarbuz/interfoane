@@ -1,2 +1,5 @@
 Cod default prog: 2222
 Cod default acess: 1111
+
+Intrare in programare: *00CCCC
+Modelele noi ICSP-01N >2024 (cu tastatura iluminata albastru si display albastru) NU mai au COD DE ACCES! 
